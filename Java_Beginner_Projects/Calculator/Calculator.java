@@ -31,7 +31,7 @@ public class Calculator {// A simple calculator program.
         int b = scanner.nextInt();
         System.out.println("Answer = " + (a - b));
         return a - b;
-    }
+    }//main file
 
     //Recent update on multiplication method.
     public static int Mul() {
